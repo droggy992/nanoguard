@@ -3,7 +3,7 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "nanoguard"
+name = "metatronnanoguard"
 version = "0.1.0"
 description = "Fast, local prompt injection detection. 16.8M param transformer."
 readme = "README.md"
