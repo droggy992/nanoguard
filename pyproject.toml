@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nanoguard"
+version = "0.1.0"
+description = "Fast, local prompt injection detection. 16.8M param transformer."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{name = "Ognjen Vucurevic"}]
+keywords = ["llm", "security", "prompt-injection", "ai-safety", "nanoguard"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "torch>=2.0",
+    "tiktoken>=0.5.0",
+]
+
+[project.scripts]
+nanoguard = "nanoguard.cli:main"
+
+[tool.setuptools.package-data]
+"nanoguard.assets" = ["*.pt", "*.pkl"]
